@@ -27,7 +27,7 @@
     "common:cleanup": "rimraf node_modules && rimraf pnpm-lock.yaml"
   },
   "dependencies": {
-    "axios": "^1.6.7",
+    "axios": "^1.18.0",
     "chatgpt": "npm:@chatgptweb/chatgpt-api@5.3.0",
     "dayjs": "^1.11.7",
     "dotenv": "^16.0.3",
@@ -39,7 +39,7 @@
     "jsonwebtoken": "^9.0.0",
     "jwt-decode": "^3.1.2",
     "mongodb": "^5.9.2",
-    "multer": "1.4.5-lts.1",
+    "multer": "2.2.0",
     "node-fetch": "^3.3.0",
     "nodemailer": "^6.9.9",
     "request-ip": "^3.3.0",
